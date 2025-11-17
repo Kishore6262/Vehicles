@@ -1,0 +1,7 @@
+INSERT INTO vehicles (name, type, category, description, hourly_rate, daily_rate, weekly_rate, image_url, available) VALUES
+('Thunderbolt Electric', 'electric', 'bike', 'Fast electric bike for city commuting', 10.00, 50.00, 300.00, 'https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&h=500&q=80', true),
+('Velocity Sport', 'sport', 'car', 'High-performance sports car', 50.00, 200.00, 1200.00, 'https://hips.hearstapps.com/hmg-prod/images/porsche-drive-experience-la-018-1638803943.jpg?crop=0.530xw:0.796xh;0.165xw,0.171xh&resize=1200:*', true),
+('Trailblazer Adventure', 'adventure', 'bike', 'Off-road adventure bike', 15.00, 70.00, 400.00, 'https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&h=500&q=80', true),
+('Elegance Luxury', 'luxury', 'car', 'Luxury sedan for special occasions', 80.00, 350.00, 2000.00, 'https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&h=500&q=80', true),
+('Eco Commuter', 'electric', 'bike', 'Eco-friendly electric bike', 8.00, 40.00, 240.00, 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&h=500&q=80', true),
+('Urban Cruiser', 'electric', 'bike', 'Comfortable electric bike for urban travel', 12.00, 60.00, 350.00, 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&h=500&q=80', true);
